@@ -1,0 +1,49 @@
+/* ==========================================
+   HERO BACKGROUND GRID SYSTEM
+   ------------------------------------------
+   Scoped background utility for HeroBg.
+   Does NOT pollute global styles.
+   ========================================== */
+
+/*
+  Design Tokens (Local Scope)
+  ------------------------------------------
+  These are defined on .bg-grid instead of :root
+  so they don't affect the entire app.
+*/
+
+.bg-grid {
+  --grid-size: 40px;             /* Distance between lines */
+  --grid-color: 0, 0, 0;         /* RGB values for grid line */
+  --grid-opacity: 0.08;          /* Line visibility */
+  --hero-bg: 230, 236, 245;      /* Base background color */
+
+  position: relative;
+  height: 100%;
+  width: 100%;
+
+  background-color: rgb(var(--hero-bg));
+
+  /*
+    Layer 1 → Vertical lines
+    Layer 2 → Horizontal lines
+    Each line is 1px thick.
+  */
+  background-image:
+    linear-gradient(
+      to right,
+      rgba(var(--grid-color), var(--grid-opacity)) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      to bottom,
+      rgba(var(--grid-color), var(--grid-opacity)) 1px,
+      transparent 1px
+    );
+
+  /*
+    Controls grid spacing.
+    This is the single most important variable.
+  */
+  background-size: var(--grid-size) var(--grid-size);
+}
