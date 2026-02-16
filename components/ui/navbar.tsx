@@ -15,8 +15,8 @@ export default function Navbar() {
                 {/* todo: add links to the buttons...  plz */}
             <Button asChild><Link href="/about">About</Link></Button>
             <Button variant="neutral" asChild><Link href="/projects">Projects</Link></Button>
-            <Button asChild><Link href="/contact">Contact</Link></Button>
-            <Button variant="neutral" asChild><Link href="/blog">Blog</Link></Button>
+            <Button asChild><Link href="/contact">GitHub</Link></Button>
+            <Button variant="neutral" asChild><Link href="/blog">Hire me</Link></Button>
             </div>
         </div>
     </nav>
