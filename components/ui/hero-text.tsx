@@ -9,13 +9,17 @@ export default function HeroText() {
 
       <div className="absolute bottom-1/3 right-[10%] w-24 h-24 bg-neo-pink rounded-full border-4 border-black shadow-hard hidden lg:block animate-pulse"></div>
 
-      <div className="absolute top-20 right-20 text-9xl opacity-5 font-black select-none pointer-events-none">
-        CODE
+      <div className="absolute bottom-10 left-155 text-9xl opacity-5 font-black select-none pointer-events-none">
+        SHIP
       </div>
-
+      <div className="absolute bottom-10 left-20 text-9xl opacity-5 font-black select-none pointer-events-none">
+        BUILD
+      </div>
+      <div className="absolute bottom-10 right-20 text-9xl opacity-5 font-black select-none pointer-events-none">
+        SCALE
+      </div>
       <div className="relative z-10 text-center max-w-5xl">
-        <div className="inline-block bg-#FFFDF5 border-2 border-black px-4 py-1 mb-6 shadow-hard reveal">
-          {/* <span className="font-mono font-bold text-neo-green bg-black px-2 mr-2">●</span> */}
+        <div className="inline-block bg-neo-white border-2 border-black px-4 py-1 mb-6 shadow-hard reveal dark:bg-neo-black">
           <span className="font-mono font-bold">plzz hire me *meow*</span>
         </div>
 
@@ -34,7 +38,7 @@ export default function HeroText() {
           <b>React • Python • Java • Node</b>
         </p> */}
 
-        <div className="flex flex-col md:flex-row justify-center gap-6 reveal">
+        <div className="flex flex-col pt-8 md:flex-row justify-center gap-6 reveal">
           <a
             href="#projects"
             className="bg-black text-white border-2 border-black px-10 py-5 text-xl font-bold shadow-2xl hover:bg-main hover:translate-x-1 hover:translate-y-1 hover:shadow-none transition-all cursor-hover"
