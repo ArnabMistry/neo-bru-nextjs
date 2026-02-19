@@ -13,16 +13,16 @@
 */
 
 .bg-grid {
-  --grid-size: 40px;             /* Distance between lines */
+  --grid-size: 70px;             /* Distance between lines */
   --grid-color: 0, 0, 0;         /* RGB values for grid line */
   --grid-opacity: 0.08;          /* Line visibility */
-  --hero-bg: 230, 236, 245;      /* Base background color */
+  --hero-bg: oklch(93.46% .0304 254.32);     /* Base background color */
 
   position: relative;
   height: 100%;
   width: 100%;
 
-  background-color: rgb(var(--hero-bg));
+  background-color: var(--hero-bg);
 
   /*
     Layer 1 → Vertical lines
@@ -54,6 +54,6 @@
 .dark .bg-grid {
   --grid-color: 255, 255, 255;   /* White grid lines */
   --grid-opacity: 0.06;          /* Slightly subtle */
-  --hero-bg: 0, 0, 0;            /* Pure black background */
+  --hero-bg: oklch(0.145 0 0);          /* Pure black background */
 }
 

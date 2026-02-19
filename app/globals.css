@@ -4,6 +4,7 @@
 
 @custom-variant dark (&:is(.dark *));
 
+
 :root {
   --secondary-background: oklch(100% 0 0);
   --main-foreground: oklch(0% 0 0);
@@ -87,7 +88,15 @@
 @theme inline {
   --animate-marquee: marquee 20s linear infinite;
 --animate-marquee2: marquee2 20s linear infinite;
-
+--color-neo-yellow: #FBFF48;
+  --color-neo-pink: #FF70A6;
+  --color-neo-blue: #3B82F6;
+  --color-neo-green: #33FF57;
+  --color-neo-purple: #A855F7;
+  --color-neo-orange: #FF9F1C;
+  --color-neo-red: #FF2A2A;
+  --color-neo-white: #FFFDF5;
+  --color-neo-black: #121212;
 @keyframes marquee {
   0% {
     transform: translateX(0%);
@@ -180,47 +189,4 @@
   body {
     @apply bg-background text-foreground;
   }
-  /* scrollbar */
-  html {
-    scrollbar-width: auto;
-    scrollbar-color: black white;
-  }
-
-  html::-webkit-scrollbar {
-    width: 28px;
-  }
-
-  html::-webkit-scrollbar-track {
-    background: white;
-    border-left: 6px solid black;
-  }
-
-  html::-webkit-scrollbar-thumb {
-    background: black;
-    border-radius: 0;
-    border: none;
-  }
-
-  html::-webkit-scrollbar-thumb:hover {
-    background: black;
-  }
-  /* Dark Mode - Two Shades of Black */
-  html.dark {
-    scrollbar-color: #2a2a2a #0d0d0d; /* thumb | track (Firefox) */
-  }
-
-  html.dark::-webkit-scrollbar-track {
-    background: #0d0d0d;
-    border-left: 6px solid #1a1a1a;
-  }
-
-  html.dark::-webkit-scrollbar-thumb {
-    background: #2a2a2a;
-    border-radius: 0;
-  }
-
-  html.dark::-webkit-scrollbar-thumb:hover {
-    background: #3a3a3a;
-  }
-  
 }
