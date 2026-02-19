@@ -47,3 +47,13 @@
   */
   background-size: var(--grid-size) var(--grid-size);
 }
+/* ==========================================
+   DARK MODE 
+   ========================================== */
+
+.dark .bg-grid {
+  --grid-color: 255, 255, 255;   /* White grid lines */
+  --grid-opacity: 0.06;          /* Slightly subtle */
+  --hero-bg: 0, 0, 0;            /* Pure black background */
+}
+
