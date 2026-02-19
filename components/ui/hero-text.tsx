@@ -9,13 +9,13 @@ export default function HeroText() {
 
       <div className="absolute bottom-1/3 right-[10%] w-24 h-24 bg-neo-pink rounded-full border-4 border-black shadow-hard hidden lg:block animate-pulse"></div>
 
-      <div className="absolute bottom-10 left-155 text-9xl opacity-5 font-black select-none pointer-events-none">
+      <div className="absolute bottom-10 left-155 text-9xl opacity-10 font-black select-none pointer-events-none">
         SHIP
       </div>
-      <div className="absolute bottom-10 left-20 text-9xl opacity-5 font-black select-none pointer-events-none">
+      <div className="absolute bottom-10 left-20 text-9xl opacity-10 font-black select-none pointer-events-none">
         BUILD
       </div>
-      <div className="absolute bottom-10 right-20 text-9xl opacity-5 font-black select-none pointer-events-none">
+      <div className="absolute bottom-10 right-20 text-9xl opacity-10 font-black select-none pointer-events-none">
         SCALE
       </div>
       <div className="relative z-10 text-center max-w-5xl">
